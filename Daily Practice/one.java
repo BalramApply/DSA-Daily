@@ -1,4 +1,4 @@
-/**
+/** [+1]
  * [Problem Name]
  * Simple Java Output Program – Print Statements Demo
  *
@@ -38,7 +38,7 @@
  */
 
 
-public class one {
+public class One {
     public static void main(String[] args) {
         
     }
@@ -84,7 +84,7 @@ public class one {
  */
 
 
-// public class one {
+// public class One {
 //     public static void main(String[] args) {
 //         // Printing "Hello World" with a newline using \n
 //         System.out.print("Hello World\n  Hello World");
