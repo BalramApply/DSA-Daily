@@ -1,4 +1,4 @@
-/** [+1]
+/** [+6]
  * [Problem Name]
  * Variable Declaration and Printing
  *
@@ -33,9 +33,17 @@
 
 public class Three {
     public static void main(String[] args) {
-    
+       
+        System.out.println("VALUE OF A : "+a);
+
+        
+        System.out.println("VALUE OF B : "+b);
+
+        
+        System.out.println("MY NAME IS : "+name);
     }
 }
+
 /**
  * [Problem Name]
  * Variable Declaration and Printing
@@ -76,11 +84,11 @@ public class Three {
 //         int b = 5;
 
 //         // Print initial values
-//         System.out.println("Initial value of a: " + a);
-//         System.out.println("Initial value of b: " + b);
+//         System.out.println("VALUE OF A : "+a);
+//         System.out.println("VALUE OF B : "+b);
 
 //         // Declare and print a string variable
 //         String name = "Balram Patel";
-//         System.out.println("Name: " + name);
+//         System.out.println("MY NAME IS : "+name);
 //     }
 // }

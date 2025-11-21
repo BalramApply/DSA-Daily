@@ -1,4 +1,4 @@
-/** [+1]
+/** [+6]
  * [Problem Name]
  * Reverse Right-Angled Star Pattern
  *
@@ -38,7 +38,10 @@
 
 public class Two {
     public static void main(String[] args) {
-        
+      System.out.println("");
+      System.out.println("");
+      System.out.println("");
+      System.out.println("");
     }
 }
 

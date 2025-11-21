@@ -1,4 +1,4 @@
-/** [+1]
+/** [+6]
  * [Problem Name]
  * Simple Java Output Program – Print Statements Demo
  *
@@ -40,7 +40,9 @@
 
 public class One {
     public static void main(String[] args) {
-        
+      System.out.print("");
+      System.out.println("");
+      System.out.println("");
     }
 }
 

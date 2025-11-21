@@ -1,4 +1,4 @@
-/** [+1]
+/** [+6]
  * [Problem Name]
  * Data Types Demonstration in Java
  *
@@ -39,6 +39,32 @@
 public class Four {
     public static void main(String[] args) {
         
+        System.out.println("INTEGER : "+a);
+        
+        
+        System.out.println("FLOAT : "+b);
+
+       
+        System.out.println("DOUBLE : "+c);
+        
+        
+        System.out.println("LONG : "+d);
+
+        
+        System.out.println("CHAR : "+e);
+        
+        
+        System.out.println("STRING : "+f);
+        
+        
+        System.out.println("BYTE : "+g);
+        
+        
+        System.out.println("SHORT : "+h);
+        
+        
+        System.out.println("BOOLEAN : "+i);
+
     }
 }
 
@@ -85,27 +111,32 @@ public class Four {
 //         // Declaring and initializing different data types
 
 //         byte smallNumber = 8; // Stores small integer values (-128 to 127)
-//         System.out.println("Byte value: " + smallNumber);
+//         System.out.println("BYTE : "+smallNumber);
 
 //         char character = 'a'; // Stores a single character
-//         System.out.println("Character value: " + character);
+//         System.out.println("CHAR : "+character);
 
 //         boolean isFalse = false; // Stores true/false values
-//         System.out.println("Boolean value: " + isFalse);
+//         System.out.println("BOOLEAN : "+isFalse);
 
 //         float floatValue = 34.0f; // Stores decimal numbers (Use 'f' for float literals)
-//         System.out.println("Float value: " + floatValue);
+//         System.out.println("FLOAT : "+floatValue);
 
 //         int integerNumber = 108; // Stores integer values
-//         System.out.println("Integer value: " + integerNumber);
+//         System.out.println("INTEGER : "+integerNumber);
 
 //         short shortNumber = 240; // Stores short integer values (-32,768 to 32,767)
-//         System.out.println("Short value: " + shortNumber);
+//         System.out.println("SHORT : "+shortNumber);
 
 //         String userName = "Balram"; // Stores a sequence of characters (String)
-//         System.out.println("String value: " + userName);
+//         System.out.println("STRING : "+userName);
 
 //         long bigNumber = 222255555L; // Stores large integer values (Use 'L' for long literals)
-//         System.out.println("Long value: " + bigNumber);
+//         System.out.println("LONG : "+bigNumber);
+
+//         Double doubleNum = 22225555588; // Stores large integer values (Use 'L' for long literals)
+//         System.out.println("DOUBLE : "+doubleNum);
+
+//  
 //     }
 // }
