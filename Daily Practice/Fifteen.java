@@ -1,4 +1,4 @@
-/** [+3]
+/** [+5]
  * [15. TOTAL COST OF STATIONERY ITEMS]
  *
  * PROBLEM STATEMENT:
@@ -54,15 +54,14 @@ public class Fifteen {
        
 
         System.out.print("ENTER THE PRICE OF AN ERASER: ");
-        
+     
 
         // Calculating total price
         
         System.out.println("BILL : " + total);
 
         // Calculating bill with 18% tax
-        
-        
+       
         System.out.println("TOTAL BILL WITH 18% TAX : " + newTotal);
     }
 }

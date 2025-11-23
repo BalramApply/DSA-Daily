@@ -1,4 +1,4 @@
-/** [+4]
+/** [+6]
  * [LeetCode 1437 — Check If All 1's Are at Least Length K Places Away]
  *
  * PROBLEM STATEMENT:
@@ -41,7 +41,7 @@ import java.util.*;
 public class OneThusandFourHundredThirtySeven {
 
     public static boolean kLengthApart(int[] nums, int k) {
-     
+        
     }
 
     // Run in VS Code

@@ -1,4 +1,4 @@
-/** [+3]
+/** [+5]
  * [13. AVERAGE OF THREE NUMBERS]
  *
  * PROBLEM STATEMENT:

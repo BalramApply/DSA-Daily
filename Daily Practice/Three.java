@@ -1,4 +1,4 @@
-/** [+6]
+/** [+8]
  * [Problem Name]
  * Variable Declaration and Printing
  *

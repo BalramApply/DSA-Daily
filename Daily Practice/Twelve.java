@@ -1,4 +1,4 @@
-/** [+4]
+/** [+6]
  * [12. TYPE PROMOTION]
  *
  * PROBLEM STATEMENT:

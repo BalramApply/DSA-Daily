@@ -1,4 +1,4 @@
-/** [+1]
+/** [+3]
  * [Problem Name]
  * LEETCODE 1930. Unique Length-3 Palindromic Subsequences
  *
@@ -47,7 +47,7 @@ import java.util.Arrays;
 public class OneThusandNineHundredThirty {
     
     public static int countPalindromicSubsequence(String s) {
-        
+      
     }
 
     public static void main(String[] args) {

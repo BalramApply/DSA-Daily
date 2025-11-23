@@ -1,4 +1,4 @@
-/** [+6]
+/** [+8]
  * [Problem Name]
  * Data Types Demonstration in Java
  *
@@ -64,7 +64,6 @@ public class Four {
         
         
         System.out.println("BOOLEAN : "+i);
-
     }
 }
 

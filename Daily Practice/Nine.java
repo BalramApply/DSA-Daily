@@ -1,4 +1,4 @@
-/** [+4]
+/** [+6]
  * [AREA OF CIRCLE]
  *
  * PROBLEM STATEMENT:
@@ -34,12 +34,10 @@ import java.util.Scanner;
 
 public class Nine {
     public static void main(String[] args) {
-        
+      
 
         System.out.print("ENTER THE REDIUS OF CIRCILE : ");
-        
-
-        
+       
         
         System.out.println("AREA OF CIRCLE : "+ area);
     }

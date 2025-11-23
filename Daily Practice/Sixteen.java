@@ -1,4 +1,4 @@
-/** [+3]
+/** [+5]
  * [16. RESULT — TYPE OF THE FINAL EXPRESSION]
  *
  * PROBLEM STATEMENT:

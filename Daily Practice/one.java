@@ -1,4 +1,4 @@
-/** [+6]
+/** [+8]
  * [Problem Name]
  * Simple Java Output Program – Print Statements Demo
  *

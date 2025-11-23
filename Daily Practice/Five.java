@@ -1,4 +1,4 @@
-/** [+5]
+/** [+7]
  * [Problem Name]
  * Simple Addition Program
  *
@@ -30,7 +30,7 @@
 
 public class Five {
     public static void main (String args[]) {
-  
+    
         System.out.println("SUM OF TWO NUMBER IS : "+sum);
     }
 }

@@ -1,4 +1,4 @@
-/** [+6]
+/** [+8]
  * [Problem Name]
  * LeetCode 3234 – Count the Number of Substrings With Dominant Ones
  *
@@ -64,7 +64,7 @@ public class ThreeThusandTwoHundredThirtyFour {
     }
 
     public static int numberOfSubstrings(String s) {
-       
+        
     }
 
     // Main method to run in VS Code
@@ -137,77 +137,77 @@ public class ThreeThusandTwoHundredThirtyFour {
 
 // public class ThreeThusandTwoHundredThirtyFour {
 
-// // Utility function to print the dp array (for debugging)
-// public static void print(int dp[]) {
-// for (int i = 0; i < dp.length; i++) {
-// System.out.print(dp[i] + " ");
-// }
-// System.out.println();
-// }
+//     // Utility function to print the dp array (for debugging)
+//     public static void print(int dp[]) {
+//         for (int i = 0; i < dp.length; i++) {
+//             System.out.print(dp[i] + " ");
+//         }
+//         System.out.println();
+//     }
 
-// // Function to count substrings where ones are dominant: (#1 >= (#0)^2)
-// public static int numberOfSubstrings(String s) {
-// int n = s.length();
+//     // Function to count substrings where ones are dominant: (#1 >= (#0)^2)
+//     public static int numberOfSubstrings(String s) {
+//         int n = s.length();
 
-// // dp[i] stores the nearest index to the left such that
-// // s[i...j] has continuous 1s except when encountering 0
-// // dp helps jump across segments instead of checking each index
-// int[] dp = new int[n + 1];
-// Arrays.fill(dp, -1);
+//         // dp[i] stores the nearest index to the left such that
+//         // s[i...j] has continuous 1s except when encountering 0
+//         // dp helps jump across segments instead of checking each index
+//         int[] dp = new int[n + 1];
+//         Arrays.fill(dp, -1);
 
-// // Fill dp array
-// // If previous character is '0', dp[i+1] = i
-// // Otherwise continue the previous segment dp[i]
-// for (int i = 0; i < n; i++) {
-// if (i == 0 || s.charAt(i - 1) == '0')
-// dp[i + 1] = i; // start a new segment
-// else
-// dp[i + 1] = dp[i]; // continue previous segment
-// }
+//         // Fill dp array
+//         // If previous character is '0', dp[i+1] = i
+//         // Otherwise continue the previous segment dp[i]
+//         for (int i = 0; i < n; i++) {
+//             if (i == 0 || s.charAt(i - 1) == '0')
+//                 dp[i + 1] = i; // start a new segment
+//             else
+//                 dp[i + 1] = dp[i]; // continue previous segment
+//         }
 
-// int res = 0; // total valid substrings
+//         int res = 0; // total valid substrings
 
-// // Iterate over each ending index i (1-indexed for dp array)
-// for (int i = 1; i <= n; i++) {
+//         // Iterate over each ending index i (1-indexed for dp array)
+//         for (int i = 1; i <= n; i++) {
 
-// // cnt0 = number of zeros, starting with character at i-1
-// int cnt0 = (s.charAt(i - 1) == '0') ? 1 : 0;
+//             // cnt0 = number of zeros, starting with character at i-1
+//             int cnt0 = (s.charAt(i - 1) == '0') ? 1 : 0;
 
-// int j = i; // j moves backward using dp jumps
+//             int j = i; // j moves backward using dp jumps
 
-// // Loop backward while zeros squared is within bounds
-// while (j > 0 && cnt0 * cnt0 <= n) {
+//             // Loop backward while zeros squared is within bounds
+//             while (j > 0 && cnt0 * cnt0 <= n) {
 
-// // Count ones = length - zeros
-// // (i - dp[j]) = total characters in this block
-// int cnt1 = (i - dp[j]) - cnt0;
+//                 // Count ones = length - zeros
+//                 // (i - dp[j]) = total characters in this block
+//                 int cnt1 = (i - dp[j]) - cnt0;
 
-// // Check condition: ones >= zeros^2
-// if (cnt0 * cnt0 <= cnt1) {
-// // Add valid substrings count
-// // Math.min ensures the valid range doesn't exceed limits
-// res += Math.min(j - dp[j], cnt1 - cnt0 * cnt0 + 1);
-// }
+//                 // Check condition: ones >= zeros^2
+//                 if (cnt0 * cnt0 <= cnt1) {
+//                     // Add valid substrings count
+//                     // Math.min ensures the valid range doesn't exceed limits
+//                     res += Math.min(j - dp[j], cnt1 - cnt0 * cnt0 + 1);
+//                 }
 
-// // Jump to left using dp
-// j = dp[j];
+//                 // Jump to left using dp
+//                 j = dp[j];
 
-// // Increase zero count for next iteration
-// cnt0++;
-// }
-// }
-// return res; // return total count
-// }
+//                 // Increase zero count for next iteration
+//                 cnt0++;
+//             }
+//         }
+//         return res; // return total count
+//     }
 
-// // Main method to run the code in VS Code
-// public static void main(String[] args) {
+//     // Main method to run the code in VS Code
+//     public static void main(String[] args) {
 
-// String s = "101101";
+//         String s = "101101";
 
-// // Call the substring counting function
-// int ans = numberOfSubstrings(s);
+//         // Call the substring counting function
+//         int ans = numberOfSubstrings(s);
 
-// // Print the result
-// System.out.println("NUMBER OF SUBSTRINGS WITH DOMINANT ONES : " + ans);
-// }
+//         // Print the result
+//         System.out.println("NUMBER OF SUBSTRINGS WITH DOMINANT ONES : " + ans);
+//     }
 // }

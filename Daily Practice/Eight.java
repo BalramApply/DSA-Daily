@@ -1,4 +1,4 @@
-/** [+5]
+/** [+7]
  * [PRODUCT]
  *
  * PROBLEM STATEMENT:
@@ -37,11 +37,11 @@ public class Eight {
       
 
         System.out.print("ENTER FIRST NUMBER : ");
-      
+     
 
         System.out.print("ENTER SECOND NUMBER : ");
         
-
+        
         System.err.println("PRODUCT OF "+a+" * "+b+" = "+product);
     }
 }

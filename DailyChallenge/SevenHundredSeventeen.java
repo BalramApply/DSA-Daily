@@ -1,4 +1,4 @@
-/** [+3]
+/** [+5]
  * [LEETCODE 717 — 1-BIT AND 2-BIT CHARACTERS]
  *
  * PROBLEM STATEMENT:

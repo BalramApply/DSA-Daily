@@ -1,4 +1,4 @@
-/** [+3]
+/** [+5]
  * [14. AREA OF A SQUARE]
  *
  * PROBLEM STATEMENT:
@@ -38,7 +38,8 @@ public class Fourteen {
     public static void main(String[] args) {  
         
         System.out.print("ENTER THE SIDE OF THE SQUARE : ");
-
+        
+        
         System.out.println("AREA OF SQUARE : " + area);
     }
 }

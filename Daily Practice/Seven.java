@@ -1,4 +1,4 @@
-/** [+5]
+/** [+7]
  * [Problem Name]
  * 
  * PROBLEM STATEMENT:
@@ -35,15 +35,14 @@ import java.util.Scanner;
 
 public class Seven {
     public static void main(String[] args) {
-        
+       
         
 
         System.out.print("ENTER FIRST NUMBER : ");
-        
+       
 
         System.out.print("ENTER SECOND NUMBER : ");
         
-
         System.err.println("SUM OF "+a+" + "+b+" = "+sum);
     }
 }

@@ -1,4 +1,4 @@
-/** [+2]
+/** [+4]
  * [Problem Name]
  * LEETCODE 757. Set Intersection Size At Least Two
  *
@@ -41,7 +41,7 @@ public class SevenHundredFiftySeven {
 
     // Original solution method
     public static int intersectionSizeTwo(int[][] intervals) {
-        
+       
     }
 
     public static void main(String[] args) {
