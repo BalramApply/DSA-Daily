@@ -1,4 +1,4 @@
-/** [+5]
+/** [+10]
  * [14. AREA OF A SQUARE]
  *
  * PROBLEM STATEMENT:

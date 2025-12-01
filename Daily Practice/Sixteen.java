@@ -1,4 +1,4 @@
-/** [+5]
+/** [+10]
  * [16. RESULT — TYPE OF THE FINAL EXPRESSION]
  *
  * PROBLEM STATEMENT:
@@ -55,7 +55,7 @@ public class Sixteen {
 
         // Calculation breakdown
         double result = (f * b) + (i % c) - (d * s);
-        System.out.println("RESULT OF THE EXPRESSION IS : "+result); // Expected Output ?
+        System.out.println("RESULT OF THE EXPRESSION IS : "+result); // Expected Output : 
     }
 }
 

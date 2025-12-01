@@ -1,4 +1,4 @@
-/** [+1]
+/** [+5]
  * [Problem Name]
  * Tax Calculation Based on Income Slabs
  *
@@ -42,6 +42,8 @@ import java.util.Scanner;
 
 public class ThirtyTwo{
     public static void main(String args[]){
+        int salary = 750000;
+        float tax=0;
         
     }
 }

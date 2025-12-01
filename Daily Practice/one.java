@@ -1,4 +1,4 @@
-/** [+8]
+/** [+10]
  * [Problem Name]
  * Simple Java Output Program – Print Statements Demo
  *
@@ -36,7 +36,6 @@
  * SPACE COMPLEXITY: O(1)
  * - No extra memory used except fixed string literals.
  */
-
 
 public class One {
     public static void main(String[] args) {

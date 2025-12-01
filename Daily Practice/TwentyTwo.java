@@ -1,4 +1,4 @@
-/**[+3]
+/** [+7]
  * [Problem Name]
  * What will be the output?
  *
@@ -54,8 +54,8 @@ public class TwentyTwo {
         int exp1 = (x * y / x);
         int exp2 = (x * (y / x ));
 
-        System.out.println("EXPRESSION FIRST IS :"+exp1);   // ans = 
-        System.out.print("EXPRESSION SECOND IS :"+exp2);    // ans = 
+        System.out.println("EXPRESSION FIRST IS : "+exp1);   // ans = 
+        System.out.print("EXPRESSION SECOND IS : "+exp2);    // ans = 
     }
 }
 

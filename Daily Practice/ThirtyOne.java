@@ -1,4 +1,4 @@
-/** [+1]
+/** [+5]
  * [Problem Name]
  * Print adult, teenager, or child using else-if statement
  *
@@ -41,7 +41,7 @@
 
 public class ThirtyOne {
     public static void main(String args[]){
-        int age = 22;
+        int age = 1;
 
     }
 }

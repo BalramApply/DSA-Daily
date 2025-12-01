@@ -1,4 +1,4 @@
-/** [+2]
+/** [+6]
  * [Problem Name]
  * If statement — print number greater than 5
  *
@@ -37,10 +37,7 @@
 public class TwentySeven {
     public static void main(String[] args) {
         int number = 10;
-
-        if (number > 5) {
-            System.out.println("number greater then 5");
-        }
+        
     }
 }
 

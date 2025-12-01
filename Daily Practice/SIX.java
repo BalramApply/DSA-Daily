@@ -1,4 +1,4 @@
-/** [+7]
+/** [+10]
  * [Problem Name]
  * Input Handling in Java (Scanner Class)
  *

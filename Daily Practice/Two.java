@@ -1,4 +1,4 @@
-/** [+8]
+/** [+10]
  * [Problem Name]
  * Reverse Right-Angled Star Pattern
  *

@@ -1,4 +1,4 @@
-/** [+6]
+/** [+10]
  * [TYPE CONVERSION: INT TO LONG]
  *
  * PROBLEM STATEMENT:
@@ -33,7 +33,7 @@
 public class Ten {
     public static void main(String args[]){  
         int a=10;
-
+     
         System.out.println("VALUE OF IMPLICIT LONG : " + b);
     }
 }

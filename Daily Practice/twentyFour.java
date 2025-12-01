@@ -1,4 +1,4 @@
-/** [+3]
+/** [+7]
  * [Problem Name]
  * What will be the output?
  *
@@ -61,7 +61,7 @@ public class twentyFour {
         x += y;
         y -= z;
         z /= (x + y);
-        System.out.println("X IS :" +x+"\n Y IS :"+y+"\n Z IS :"+z); // Ans x : , y : , z : ,
+        System.out.println(" X IS :" +x+"\n Y IS :"+y+"\n Z IS :"+z); // Ans x : , y : , z : ,
     }
 }
 

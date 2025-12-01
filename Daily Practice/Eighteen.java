@@ -1,4 +1,4 @@
-/** [+4]
+/** [+9]
  * [Topic Name]
  * UNARY OPERATORS
  *
@@ -51,7 +51,7 @@
 public class Eighteen {
     public static void main(String[] args) {
         // Pre-increment
-        int a=
+        int a =
         int b = 
         System.out.println("PRE-INCREMENT (a): " + a);
         System.out.println("AFTER PRE-INCREMENT (b): " + b);

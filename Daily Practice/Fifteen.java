@@ -1,4 +1,4 @@
-/** [+5]
+/** [+10]
  * [15. TOTAL COST OF STATIONERY ITEMS]
  *
  * PROBLEM STATEMENT:

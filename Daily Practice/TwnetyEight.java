@@ -1,4 +1,4 @@
-/** [+2]
+/** [+6]
  * [Problem Name]
  * Check age category (adult, teenager, or not adult)
  *
@@ -44,7 +44,8 @@
 
 public class TwnetyEight {
     public static void main(String args[]){
-        int age = 16;
+        int age = 19;
+       
     }
 }
 

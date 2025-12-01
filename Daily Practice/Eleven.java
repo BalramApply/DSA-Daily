@@ -1,4 +1,4 @@
-/** [+6]
+/** [+10]
  * [TYPE CASTING: FLOAT → INT AND CHAR → INT]
  *
  * PROBLEM STATEMENT:

@@ -1,4 +1,4 @@
-/** [+3]
+/** [+7]
  * [Problem Name]
  * What will be the output?
  *

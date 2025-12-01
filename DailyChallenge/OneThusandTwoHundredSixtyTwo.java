@@ -1,4 +1,4 @@
-/** [+1]
+/** [+5]
  * [Problem Name]
  * Leetcode 1262 — Greatest Sum Divisible by Three
  *

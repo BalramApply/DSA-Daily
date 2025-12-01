@@ -1,4 +1,4 @@
-/** [+1]
+/** [+5]
  * [Problem Name]
  * Print whether a number is odd or even
  *
@@ -36,8 +36,8 @@
 
 public class Thirty {
     public static void main(String args[]){
-        int n = 5;
-
+        int n = 50;
+       
     }
 }
 
